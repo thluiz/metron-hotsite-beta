@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LAYA — Visual Synopsis | A Gothic Novel by Julio Camacho</title>
+<meta name="description" content="LAYA — a Gothic novel by Julio Camacho. On the seventeenth-century Adriatic coast, a cursed young woman gains the power to absorb her victims’ memories and intellect. A Metron Original.">
+<meta property="og:title" content="LAYA — Visual Synopsis">
+<meta property="og:description" content="For love, she embraced eternity but relinquished her humanity.">
+<meta property="og:image" content="assets/slides/s01.webp">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="assets/slides/s01.webp" as="image">
+<link rel="preload" href="assets/fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Fell";src:url(assets/fonts/im-fell-english-latin-400-normal.woff2) format("woff2");font-display:block;ascent-override:90.53%;descent-override:36.33%;line-gap-override:0%}
+@font-face{font-family:"Fell";src:url(assets/fonts/im-fell-english-latin-400-italic.woff2) format("woff2");font-style:italic;font-display:block;ascent-override:90.53%;descent-override:36.33%;line-gap-override:0%}
+@font-face{font-family:"CinzelL";src:url(assets/fonts/cinzel-latin-400-normal.woff2) format("woff2");font-display:block;ascent-override:97.6%;descent-override:37.2%;line-gap-override:0%}
+@font-face{font-family:"AvenirL";src:url(assets/fonts/nunito-sans-latin-400-normal.woff2) format("woff2");font-display:block;ascent-override:101.1%;descent-override:35.3%;line-gap-override:0%}
+@font-face{font-family:"CondL";src:url(assets/fonts/barlow-condensed-latin-400-normal.woff2) format("woff2");font-display:block;ascent-override:100%;descent-override:20%;line-gap-override:0%}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000}
+body{background:#000;color:#b1a998;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+main{display:block}
+
+/* one exact 16:9 slide per screen, never cropped */
+.slide{display:block;padding:0;margin:0}
+.stage{position:relative;margin:0 auto;width:min(100vw,calc(100svh * 1.77706));aspect-ratio:792/445.68;container-type:inline-size;overflow:hidden;background:#000}
+.stage .bg{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
+
+/* live text, set on the PDF's own coordinates */
+.t{position:absolute;white-space:pre;line-height:normal;font-kerning:none;font-feature-settings:"kern" 0;font-variant-ligatures:common-ligatures;font-synthesis:none}
+.t span{font-size:inherit}
+.fr{font-family:"Fell",serif;font-style:normal}
+.fi{font-family:"Fell",serif;font-style:italic}
+.ci{font-family:"CinzelL",serif}
+.av{font-family:"AvenirL",sans-serif}
+.ac{font-family:"CondL",sans-serif}
+.cac{position:relative;display:inline-block}
+.cac::after{content:"\00B4";position:absolute;left:.02em;right:0;text-align:center;top:-.1em;font-size:.9em}
+.t.sp{width:1px}
+.hit{position:absolute;display:block;z-index:2}
+::selection{background:rgba(120,40,34,.85);color:#f2ebe0}
+
+/* discreet index */
+.rail{position:fixed;left:clamp(8px,1vw,18px);top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:6px;mix-blend-mode:difference}
+.rail a{position:relative;display:flex;align-items:center;height:5px;text-decoration:none}
+.rail i{display:block;height:1px;width:var(--len,5px);background:rgba(230,222,208,var(--op,.35))}
+.rail b{position:absolute;left:30px;top:50%;transform:translateY(-50%);font:400 11px/1 "CinzelL",serif;letter-spacing:.16em;color:#e6decf;white-space:nowrap;opacity:0;pointer-events:none}
+.rail a:hover b{opacity:.9}
+.rail a:hover i{width:22px}
+
+.worm{position:absolute;left:0;top:0;pointer-events:none;z-index:10;display:none}
+
+@media (orientation:portrait){
+  .stage{width:100vw}
+  .rail{display:none}
+}
+@media print{.rail,.worm{display:none}.slide{page-break-after:always}}
+</style>
+</head>
+<body>
+<nav class="rail" aria-label="Slides"><a href="#s1"><i></i><b>LAYA</b></a><a href="#s2"><i></i><b>The Premise</b></a><a href="#s3"><i></i><b>Laya’s World</b></a><a href="#s4"><i></i><b>A Life Of Her Own</b></a><a href="#s5"><i></i><b>A Bartered Heart</b></a><a href="#s6"><i></i><b>The Island Of The Dead</b></a><a href="#s7"><i></i><b>Something Should Never Awaken</b></a><a href="#s8"><i></i><b>The Horror Of Closing Her  Eyes</b></a><a href="#s9"><i></i><b>The Abduction</b></a><a href="#s10"><i></i><b>The Price Of Love</b></a><a href="#s11"><i></i><b>Beneath The Skin</b></a><a href="#s12"><i></i><b>Love Becomes Obsession</b></a><a href="#s13"><i></i><b>The Spreading Terror</b></a><a href="#s14"><i></i><b>The Hunter Becomes The Hunted</b></a><a href="#s15"><i></i><b>The Silent Menace</b></a><a href="#s16"><i></i><b>Irreversible Vengeance</b></a><a href="#s17"><i></i><b>No More Hiding</b></a><a href="#s18"><i></i><b>No Escape From Fate</b></a><a href="#s19"><i></i><b>The Earth Claims Her</b></a><a href="#s20"><i></i><b>The Discovery</b></a><a href="#s21"><i></i><b>The First Connection</b></a><a href="#s22"><i></i><b>A Face From The Past</b></a><a href="#s23"><i></i><b>The Rise Of A New Laya</b></a><a href="#s24"><i></i><b>Love Never Forgets</b></a><a href="#s25"><i></i><b>Why Now?</b></a><a href="#s26"><i></i><b>Comparables</b></a><a href="#s27"><i></i><b>Author</b></a><a href="#s28"><i></i><b>Contact</b></a></nav>
+<main>
+<section class="slide" id="s1" data-n="1">
+ <div class="stage"><img class="bg" src="assets/slides/s01.webp" alt="" width="2400" height="1350" loading="eager" decoding="async"><div class="t sp ci" role="text" aria-label="A METRON ORIGINAL" style="left:61.291%;top:3.654%;font-size:1.5152cqw;color:#c7b9a3"><span aria-hidden="true"><span style="position:absolute;left:0.0000em">A</span><span style="position:absolute;left:1.3220em">M</span><span style="position:absolute;left:2.4330em">E</span><span style="position:absolute;left:3.1900em">T</span><span style="position:absolute;left:3.9880em">R</span><span style="position:absolute;left:4.8000em">O</span><span style="position:absolute;left:5.7980em">N</span><span style="position:absolute;left:7.2490em">O</span><span style="position:absolute;left:8.2470em">R</span><span style="position:absolute;left:9.0740em">I</span><span style="position:absolute;left:9.5720em">G</span><span style="position:absolute;left:10.5250em">I</span><span style="position:absolute;left:11.0430em">N</span><span style="position:absolute;left:12.0490em">A</span><span style="position:absolute;left:12.9410em">L</span></span>&#8203;</div><div class="t sp av" role="text" aria-label="A GOTHIC NOVEL BY" style="left:64.896%;top:89.112%;font-size:1.0101cqw;color:#dacdb5"><span aria-hidden="true"><span style="position:absolute;left:0.0000em">A</span><span style="position:absolute;left:1.3640em">G</span><span style="position:absolute;left:2.3420em">O</span><span style="position:absolute;left:3.3760em">T</span><span style="position:absolute;left:4.1500em">H</span><span style="position:absolute;left:5.0720em">I</span><span style="position:absolute;left:5.5360em">C</span><span style="position:absolute;left:6.9180em">N</span><span style="position:absolute;left:7.8960em">O</span><span style="position:absolute;left:8.9300em">V</span><span style="position:absolute;left:9.7410em">E</span><span style="position:absolute;left:10.5340em">L</span><span style="position:absolute;left:11.7120em">B</span><span style="position:absolute;left:12.5420em">Y</span></span>&#8203;</div><div class="t sp av" role="text" aria-label="JULIO CAMACHO" style="left:64.111%;top:92.226%;font-size:1.3889cqw;color:#ffffff"><span aria-hidden="true"><span style="position:absolute;left:0.0000em">J</span><span style="position:absolute;left:0.6820em">U</span><span style="position:absolute;left:1.5680em">L</span><span style="position:absolute;left:2.2680em">I</span><span style="position:absolute;left:2.7320em">O</span><span style="position:absolute;left:4.2440em">C</span><span style="position:absolute;left:5.1480em">A</span><span style="position:absolute;left:6.0340em">M</span><span style="position:absolute;left:7.1240em">A</span><span style="position:absolute;left:8.0100em">C</span><span style="position:absolute;left:8.9140em">H</span><span style="position:absolute;left:9.8360em">O</span></span>&#8203;</div></div>
+</section><section class="slide" id="s2" data-n="2">
+ <div class="stage"><img class="bg" src="assets/slides/s02.webp" alt="" width="2400" height="1350" loading="eager" decoding="async"><div class="t" style="left:50.000%;transform:translateX(-50%);top:31.751%;font-size:2.0202cqw"><span class="fr">On the seventeenth-century Adriatic coast,</span></div><div class="t" style="left:50.000%;transform:translateX(-50%);top:36.238%;font-size:2.0202cqw"><span class="fr">a cursed young woman gains the power</span></div><div class="t" style="left:50.000%;transform:translateX(-50%);top:40.726%;font-size:2.0202cqw"><span class="fr">to absorb her victims’ memories and intellect.</span></div><div class="t" style="left:50.000%;transform:translateX(-50%);top:49.286%;font-size:2.0202cqw"><span class="fr">As she uses it to find and avenge the man she loves,</span></div><div class="t" style="left:50.000%;transform:translateX(-50%);top:53.774%;font-size:2.0202cqw"><span class="fr">she succumbs to an insatiable hunger</span></div><div class="t" style="left:50.000%;transform:translateX(-50%);top:58.261%;font-size:2.0202cqw"><span class="fr">that transforms her into a monster</span></div><div class="t" style="left:50.000%;transform:translateX(-50%);top:62.749%;font-size:2.0202cqw"><span class="fr">and threatens to devour her own humanity.</span></div><div class="t" style="left:10.985%;transform:translateX(-50%);top:7.618%;font-size:1.5152cqw"><span class="fr" style="color:#968e82">THE PREMISE</span></div></div>
+</section><section class="slide" id="s3" data-n="3">
+ <div class="stage"><img class="bg" src="assets/slides/s03.webp" alt="Laya’s World — a map of the Bocche di Cattaro. In 1666, under Venetian rule, Cattaro lived off the Adriatic. The bay linked the Varenović palace to the quay and to the monastery on Sveti Đorđe, the Island of the Dead. From the monastery, one could see the Valley of Shadows, home to the witch Laya would one day turn to." width="2400" height="1350" loading="lazy" decoding="async"></div>
+</section><section class="slide" id="s4" data-n="4">
+ <div class="stage"><img class="bg" src="assets/slides/s04.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:5.217%;top:6.811%;font-size:1.5152cqw"><span class="fr" style="color:#968e82">SYNOPSIS</span></div><div class="t" style="left:6.393%;top:26.949%;font-size:2.0202cqw"><span class="fr">A LIFE OF HER OWN</span></div><div class="t" style="left:6.393%;top:38.616%;font-size:2.0202cqw"><span class="fr">Raised under her parents’ oppressive control,</span></div><div class="t" style="left:6.393%;top:43.104%;font-size:2.0202cqw"><span class="fr">Laya Varenovi<span class="cac">c</span> has never been free</span></div><div class="t" style="left:6.393%;top:47.591%;font-size:2.0202cqw"><span class="fr">to choose her own future.</span></div><div class="t" style="left:6.393%;top:54.771%;font-size:2.0202cqw"><span class="fr">With Alok, she dreams of a life</span></div><div class="t" style="left:6.393%;top:59.259%;font-size:2.0202cqw"><span class="fr">beyond her family’s demands.</span></div><div class="t" style="left:6.393%;top:68.234%;font-size:2.0202cqw"><span class="fr">But to her parents, he has no noble blood,</span></div><div class="t" style="left:6.393%;top:72.722%;font-size:2.0202cqw"><span class="fr">and their love threatens their control.</span></div></div>
+</section><section class="slide" id="s5" data-n="5">
+ <div class="stage"><img class="bg" src="assets/slides/s05.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:13.241%;top:20.127%;font-size:2.0202cqw"><span class="fr">A BARTERED HEART</span></div><div class="t" style="right:13.240%;top:34.487%;font-size:2.0202cqw"><span class="fr">To save his family from ruin,</span></div><div class="t" style="right:13.240%;top:38.975%;font-size:2.0202cqw"><span class="fr">Laya’s father promises her to Vittorio,</span></div><div class="t" style="right:13.241%;top:43.462%;font-size:2.0202cqw"><span class="fr">a powerful Venetian aristocrat.</span></div><div class="t" style="right:13.241%;top:50.642%;font-size:2.0202cqw"><span class="fr">Through hidden letters,</span></div><div class="t" style="right:13.241%;top:55.130%;font-size:2.0202cqw"><span class="fr">Laya and Alok plan their escape.</span></div><div class="t" style="right:13.241%;top:62.310%;font-size:2.0202cqw"><span class="fr">To choose love,</span></div><div class="t" style="right:13.241%;top:66.797%;font-size:2.0202cqw"><span class="fr">she must leave everything behind.</span></div></div>
+</section><section class="slide" id="s6" data-n="6">
+ <div class="stage"><img class="bg" src="assets/slides/s06.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:12.737%;top:36.222%;font-size:2.0202cqw"><span class="fr">Laya flees with Alok</span></div><div class="t" style="right:12.736%;top:40.709%;font-size:2.0202cqw"><span class="fr">to the secluded Island of the Dead.</span></div><div class="t" style="right:12.737%;top:47.889%;font-size:2.0202cqw"><span class="fr">Among ancient graves</span></div><div class="t" style="right:12.737%;top:52.377%;font-size:2.0202cqw"><span class="fr">and a few reclusive monks,</span></div><div class="t" style="right:12.736%;top:56.864%;font-size:2.0202cqw"><span class="fr">they hope to begin a life of their own.</span></div><div class="t" style="right:12.736%;top:64.044%;font-size:2.0202cqw"><span class="fr">But what lies beneath the island</span></div><div class="t" style="right:12.737%;top:68.532%;font-size:2.0202cqw"><span class="fr">will turn their love into horror.</span></div><div class="t" style="right:12.736%;top:24.180%;font-size:2.0202cqw"><span class="fr">THE ISLAND OF THE DEAD</span></div></div>
+</section><section class="slide" id="s7" data-n="7">
+ <div class="stage"><img class="bg" src="assets/slides/s07.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:7.066%;top:24.411%;font-size:2.0202cqw"><span class="fr">SOMETHING SHOULD NEVER</span></div><div class="t" style="left:7.066%;top:28.899%;font-size:2.0202cqw"><span class="fr">AWAKEN</span></div><div class="t" style="left:7.066%;top:43.259%;font-size:2.0202cqw"><span class="fr">An ancient grave has been breached,</span></div><div class="t" style="left:7.066%;top:47.746%;font-size:2.0202cqw"><span class="fr">threatening to unleash a terrible curse.</span></div><div class="t" style="left:7.066%;top:54.926%;font-size:2.0202cqw"><span class="fr">Aware of the danger, the monks struggle</span></div><div class="t" style="left:7.066%;top:59.414%;font-size:2.0202cqw"><span class="fr">to seal the cracks through which the</span></div><div class="t" style="left:7.066%;top:63.901%;font-size:2.0202cqw"><span class="fr">larvae escape, before it is too late.</span></div></div>
+</section><section class="slide" id="s8" data-n="8">
+ <div class="stage"><img class="bg" src="assets/slides/s08.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:7.664%;top:19.799%;font-size:2.0202cqw"><span class="fr">THE HORROR</span></div><div class="t" style="right:7.664%;top:24.286%;font-size:2.0202cqw"><span class="fr">OF CLOSING HER  EYES</span></div><div class="t" style="right:7.664%;top:38.646%;font-size:2.0202cqw"><span class="fr">Night after night,</span></div><div class="t" style="right:7.664%;top:43.134%;font-size:2.0202cqw"><span class="fr">her dreams of worms and tombs</span></div><div class="t" style="right:7.664%;top:47.621%;font-size:2.0202cqw"><span class="fr">grow more terrifying.</span></div><div class="t" style="right:7.663%;top:54.801%;font-size:2.0202cqw"><span class="fr">Desperate to escape the nightmares,</span></div><div class="t" style="right:7.664%;top:59.289%;font-size:2.0202cqw"><span class="fr">Laya seeks out a witch who offers her a pact</span></div><div class="t" style="right:7.664%;top:63.776%;font-size:2.0202cqw"><span class="fr">and delivers an ominous prophecy.</span></div></div>
+</section><section class="slide" id="s9" data-n="9">
+ <div class="stage"><img class="bg" src="assets/slides/s09.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:9.179%;top:27.652%;font-size:2.0202cqw"><span class="fr">THE ABDUCTION</span></div><div class="t" style="left:9.179%;top:39.319%;font-size:2.0202cqw"><span class="fr">Humiliated by Laya’s rejection</span></div><div class="t" style="left:9.179%;top:43.807%;font-size:2.0202cqw"><span class="fr">and determined to reclaim</span></div><div class="t" style="left:9.179%;top:48.294%;font-size:2.0202cqw"><span class="fr">what he believes is rightfully his,</span></div><div class="t" style="left:9.179%;top:52.782%;font-size:2.0202cqw"><span class="fr">Vittorio abducts Alok.</span></div><div class="t" style="left:9.179%;top:59.962%;font-size:2.0202cqw"><span class="fr">Alok disappears without a trace.</span></div></div>
+</section><section class="slide" id="s10" data-n="10">
+ <div class="stage"><img class="bg" src="assets/slides/s10.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:13.637%;top:15.235%;font-size:2.0202cqw"><span class="fr">THE PRICE OF LOVE</span></div><div class="t" style="right:13.637%;top:25.632%;font-size:2.0202cqw"><span class="fr">Desperate to find Alok after his disappearance,</span></div><div class="t" style="right:13.637%;top:30.119%;font-size:2.0202cqw"><span class="fr">Laya returns to the witch</span></div><div class="t" style="right:13.637%;top:34.607%;font-size:2.0202cqw"><span class="fr">she once sought out free herself</span></div><div class="t" style="right:13.637%;top:39.094%;font-size:2.0202cqw"><span class="fr">from her tormenting nightmares.</span></div><div class="t" style="right:13.635%;top:46.274%;font-size:2.0202cqw"><span class="fr">Willing to do anything to find him,</span></div><div class="t" style="right:13.637%;top:50.762%;font-size:2.0202cqw"><span class="fr">she enters into a pact that allows her</span></div><div class="t" style="right:13.637%;top:55.249%;font-size:2.0202cqw"><span class="fr">to invade minds and absorb memories.</span></div><div class="t" style="right:13.637%;top:62.429%;font-size:2.0202cqw"><span class="fr">She has yet to grasp the price</span></div><div class="t" style="right:13.637%;top:66.917%;font-size:2.0202cqw"><span class="fr">others will pay for her search.</span></div><div class="t" style="right:13.636%;top:74.097%;font-size:2.0202cqw"><span class="fr">Still less does she imagine the pleasure she will take</span></div><div class="t" style="right:13.638%;top:78.584%;font-size:2.0202cqw"><span class="fr">in the power their lives afford her.</span></div></div>
+</section><section class="slide" id="s11" data-n="11">
+ <div class="stage"><img class="bg" src="assets/slides/s11.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:5.214%;top:52.454%;font-size:2.0202cqw"><span class="fr">Worms emerge from Laya’s fingertips</span></div><div class="t" style="left:5.214%;top:56.942%;font-size:2.0202cqw"><span class="fr">and slip into her victims’ ears,</span></div><div class="t" style="left:5.214%;top:61.429%;font-size:2.0202cqw"><span class="fr">eyes and mouths, allowing her to steal</span></div><div class="t" style="left:5.214%;top:65.917%;font-size:2.0202cqw"><span class="fr">their memories and thoughts.</span></div><div class="t" style="left:5.214%;top:73.097%;font-size:2.0202cqw"><span class="fr">Obsessively, Laya searches her victims’ memories</span></div><div class="t" style="left:5.214%;top:77.584%;font-size:2.0202cqw"><span class="fr">for traces of Alok,</span></div><div class="t" style="left:5.214%;top:82.072%;font-size:2.0202cqw"><span class="fr">hoping to find any clue to his whereabouts.</span></div><div class="t" style="left:5.340%;top:42.005%;font-size:2.0202cqw"><span class="fr">BENEATH THE SKIN</span></div></div>
+</section><section class="slide" id="s12" data-n="12">
+ <div class="stage"><img class="bg" src="assets/slides/s12.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:10.070%;top:19.947%;font-size:2.0202cqw"><span class="fr">LOVE BECOMES</span></div><div class="t" style="right:10.067%;top:24.434%;font-size:2.0202cqw"><span class="fr">OBSESSION</span></div><div class="t" style="right:10.069%;top:33.986%;font-size:2.0202cqw"><span class="fr">Laya discovers that Vittorio</span></div><div class="t" style="right:10.069%;top:38.473%;font-size:2.0202cqw"><span class="fr">tortured and murdered Alok.</span></div><div class="t" style="right:10.069%;top:45.653%;font-size:2.0202cqw"><span class="fr">Her grief turns to rage.</span></div><div class="t" style="right:10.069%;top:52.833%;font-size:2.0202cqw"><span class="fr">Consumed by her desire for revenge,</span></div><div class="t" style="right:10.069%;top:57.321%;font-size:2.0202cqw"><span class="fr">Laya grows more powerful</span></div><div class="t" style="right:10.069%;top:61.808%;font-size:2.0202cqw"><span class="fr">with every soul she steals,</span></div><div class="t" style="right:10.069%;top:66.296%;font-size:2.0202cqw"><span class="fr">drifting irreversibly away</span></div><div class="t" style="right:10.069%;top:70.784%;font-size:2.0202cqw"><span class="fr">from the woman Alok once loved.</span></div></div>
+</section><section class="slide" id="s13" data-n="13">
+ <div class="stage"><img class="bg" src="assets/slides/s13.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:7.066%;top:24.172%;font-size:2.0202cqw"><span class="fr">THE SPREADING TERROR</span></div><div class="t" style="left:7.066%;top:38.533%;font-size:2.0202cqw"><span class="fr">Laya roams the city in search of Vittorio,</span></div><div class="t" style="left:7.066%;top:43.020%;font-size:2.0202cqw"><span class="fr">leaving a growing trail of victims</span></div><div class="t" style="left:7.066%;top:47.508%;font-size:2.0202cqw"><span class="fr">in her wake.</span></div><div class="t" style="left:7.066%;top:54.688%;font-size:2.0202cqw"><span class="fr">Whispers of a monstrous creature</span></div><div class="t" style="left:7.066%;top:59.175%;font-size:2.0202cqw"><span class="fr">grow into terrifying legends,</span></div><div class="t" style="left:7.066%;top:63.663%;font-size:2.0202cqw"><span class="fr">spreading panic and dread</span></div><div class="t" style="left:7.066%;top:68.150%;font-size:2.0202cqw"><span class="fr">throughout the city.</span></div></div>
+</section><section class="slide" id="s14" data-n="14">
+ <div class="stage"><img class="bg" src="assets/slides/s14.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:10.839%;top:16.301%;font-size:2.0202cqw"><span class="fr">THE HUNTER</span></div><div class="t" style="right:10.839%;top:20.788%;font-size:2.0202cqw"><span class="fr">BECOMES THE HUNTED</span></div><div class="t" style="right:10.838%;top:35.149%;font-size:2.0202cqw"><span class="fr">Aware that Laya is hunting him,</span></div><div class="t" style="right:10.838%;top:39.636%;font-size:2.0202cqw"><span class="fr">Vittorio turns the city&#x27;s fear</span></div><div class="t" style="right:10.838%;top:44.124%;font-size:2.0202cqw"><span class="fr">into a weapon against her.</span></div><div class="t" style="right:10.838%;top:51.304%;font-size:2.0202cqw"><span class="fr">Her portraits flood the streets,</span></div><div class="t" style="right:10.838%;top:55.791%;font-size:2.0202cqw"><span class="fr">branding her as the monster behind</span></div><div class="t" style="right:10.838%;top:60.279%;font-size:2.0202cqw"><span class="fr">the mysterious attacks that leave</span></div><div class="t" style="right:10.838%;top:64.766%;font-size:2.0202cqw"><span class="fr">victims wandering like living corpses.</span></div><div class="t" style="right:10.838%;top:71.946%;font-size:2.0202cqw"><span class="fr">Widespread fear erupts</span></div><div class="t" style="right:10.838%;top:76.434%;font-size:2.0202cqw"><span class="fr">into a relentless hunt for Laya.</span></div></div>
+</section><section class="slide" id="s15" data-n="15">
+ <div class="stage"><img class="bg" src="assets/slides/s15.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:10.266%;top:39.194%;font-size:2.0202cqw"><span class="fr">As the city intensifies its hunt for Laya,</span></div><div class="t" style="right:10.266%;top:43.682%;font-size:2.0202cqw"><span class="fr">she turns her own pursuers</span></div><div class="t" style="right:10.266%;top:48.169%;font-size:2.0202cqw"><span class="fr">into instruments of her search,</span></div><div class="t" style="right:10.266%;top:52.657%;font-size:2.0202cqw"><span class="fr">drawing ever closer to Vittorio.</span></div><div class="t" style="right:10.266%;top:59.837%;font-size:2.0202cqw"><span class="fr">Confident in the protection of his guards</span></div><div class="t" style="right:10.267%;top:64.324%;font-size:2.0202cqw"><span class="fr">and the power of his influence,</span></div><div class="t" style="right:10.266%;top:68.812%;font-size:2.0202cqw"><span class="fr">Vittorio remains unaware</span></div><div class="t" style="right:10.266%;top:73.299%;font-size:2.0202cqw"><span class="fr">that Laya is about to catch up with him.</span></div><div class="t" style="right:10.266%;top:26.083%;font-size:2.0202cqw"><span class="fr">THE SILENT MENACE</span></div></div>
+</section><section class="slide" id="s16" data-n="16">
+ <div class="stage"><img class="bg" src="assets/slides/s16.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:6.111%;top:32.713%;font-size:2.0202cqw"><span class="fr">When Laya finally enters Vittorio’s mind,</span></div><div class="t" style="left:6.111%;top:37.201%;font-size:2.0202cqw"><span class="fr">she witnesses Alok’s torture and death.</span></div><div class="t" style="left:6.111%;top:44.381%;font-size:2.0202cqw"><span class="fr">Overcome by uncontrollable rage,</span></div><div class="t" style="left:6.111%;top:48.868%;font-size:2.0202cqw"><span class="fr">she loses control of the larvae,</span></div><div class="t" style="left:6.111%;top:53.356%;font-size:2.0202cqw"><span class="fr">which suffocate Vittorio to death.</span></div><div class="t" style="left:6.111%;top:60.536%;font-size:2.0202cqw"><span class="fr">Desperate to discover where her beloved’s body lies,</span></div><div class="t" style="left:6.111%;top:65.023%;font-size:2.0202cqw"><span class="fr">she tries to retrieve his memories,</span></div><div class="t" style="left:6.111%;top:69.511%;font-size:2.0202cqw"><span class="fr">but they have vanished with him.</span></div><div class="t" style="left:6.111%;top:76.691%;font-size:2.0202cqw"><span class="fr">Laya has just destroyed her last hope of finding Alok</span></div><div class="t" style="left:6.111%;top:81.178%;font-size:2.0202cqw"><span class="fr">and seeing him one final time.</span></div><div class="t" style="left:6.111%;top:21.064%;font-size:2.0202cqw"><span class="fr">IRREVERSIBLE VENGEANCE</span></div></div>
+</section><section class="slide" id="s17" data-n="17">
+ <div class="stage"><img class="bg" src="assets/slides/s17.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:11.774%;top:14.067%;font-size:2.0202cqw"><span class="fr">NO MORE HIDING</span></div><div class="t" style="right:11.773%;top:28.427%;font-size:2.0202cqw"><span class="fr">With no hope left of discovering</span></div><div class="t" style="right:11.773%;top:32.915%;font-size:2.0202cqw"><span class="fr">where Alok’s body lies,</span></div><div class="t" style="right:11.773%;top:37.402%;font-size:2.0202cqw"><span class="fr">Laya loses her reason to live.</span></div><div class="t" style="right:11.773%;top:44.582%;font-size:2.0202cqw"><span class="fr">Devastated, she wanders</span></div><div class="t" style="right:11.773%;top:49.070%;font-size:2.0202cqw"><span class="fr">aimlessly through the streets,</span></div><div class="t" style="right:11.773%;top:53.558%;font-size:2.0202cqw"><span class="fr">oblivious to the eyes beginning to follow her.</span></div><div class="t" style="right:11.773%;top:60.738%;font-size:2.0202cqw"><span class="fr">Her face is recognized.</span></div><div class="t" style="right:11.772%;top:67.918%;font-size:2.0202cqw"><span class="fr">Cries of alarm echo through the streets,</span></div><div class="t" style="right:11.783%;top:72.405%;font-size:2.0202cqw"><span class="fr">drawing a growing crowd,</span></div><div class="t" style="right:11.773%;top:76.893%;font-size:2.0202cqw"><span class="fr">while Laya remains unaware</span></div><div class="t" style="right:11.773%;top:81.380%;font-size:2.0202cqw"><span class="fr">of the danger closing in.</span></div></div>
+</section><section class="slide" id="s18" data-n="18">
+ <div class="stage"><img class="bg" src="assets/slides/s18.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:7.002%;top:20.162%;font-size:2.0202cqw"><span class="fr">NO ESCAPE FROM FATE</span></div><div class="t" style="left:7.002%;top:34.523%;font-size:2.0202cqw"><span class="fr">Laya wanders through the streets,</span></div><div class="t" style="left:7.002%;top:39.010%;font-size:2.0202cqw"><span class="fr">making her way toward the cliffs.</span></div><div class="t" style="left:7.002%;top:46.190%;font-size:2.0202cqw"><span class="fr">An increasingly enraged crowd gathers behind her,</span></div><div class="t" style="left:7.002%;top:50.678%;font-size:2.0202cqw"><span class="fr">blocking her escape.</span></div><div class="t" style="left:7.002%;top:57.858%;font-size:2.0202cqw"><span class="fr">Consumed by hatred and a thirst for vengeance,</span></div><div class="t" style="left:7.002%;top:62.345%;font-size:2.0202cqw"><span class="fr">the townspeople demand the death</span></div><div class="t" style="left:7.002%;top:66.833%;font-size:2.0202cqw"><span class="fr">of the creature that has terrorized them.</span></div><div class="t" style="left:7.002%;top:74.013%;font-size:2.0202cqw"><span class="fr">The mob closes in, preparing to lynch her.</span></div></div>
+</section><section class="slide" id="s19" data-n="19">
+ <div class="stage"><img class="bg" src="assets/slides/s19.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:7.066%;top:22.198%;font-size:2.0202cqw"><span class="fr">THE EARTH CLAIMS HER</span></div><div class="t" style="left:7.066%;top:36.558%;font-size:2.0202cqw"><span class="fr">A faint tremor catches the crowd off guard.</span></div><div class="t" style="left:7.066%;top:43.738%;font-size:2.0202cqw"><span class="fr">Moments later, a second, stronger tremor</span></div><div class="t" style="left:7.066%;top:48.226%;font-size:2.0202cqw"><span class="fr">heralds a devastating earthquake.</span></div><div class="t" style="left:7.066%;top:55.406%;font-size:2.0202cqw"><span class="fr">The mob flees in terror, but Laya remains</span></div><div class="t" style="left:7.066%;top:59.893%;font-size:2.0202cqw"><span class="fr">motionless as the collapsing cliffs bury her.</span></div><div class="t" style="left:7.066%;top:67.073%;font-size:2.0202cqw"><span class="fr">The witch’s prophecy is fulfilled.</span></div></div>
+</section><section class="slide" id="s20" data-n="20">
+ <div class="stage"><img class="bg" src="assets/slides/s20.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:6.548%;top:26.209%;font-size:2.0202cqw"><span class="fr">THE DISCOVERY</span></div><div class="t" style="left:6.548%;top:42.364%;font-size:2.0202cqw"><span class="fr">During construction of a modern data center,</span></div><div class="t" style="left:6.548%;top:46.851%;font-size:2.0202cqw"><span class="fr">workers uncover a seemingly mummified woman.</span></div><div class="t" style="left:6.548%;top:54.031%;font-size:2.0202cqw"><span class="fr">Rushed to a hospital,</span></div><div class="t" style="left:6.548%;top:58.519%;font-size:2.0202cqw"><span class="fr">she is severely dehydrated, yet inexplicably alive.</span></div><div class="t" style="left:6.811%;top:29.649%;font-size:2.0202cqw"><span class="fr">KOTOR,</span><span class="fr"> 2027</span></div></div>
+</section><section class="slide" id="s21" data-n="21">
+ <div class="stage"><img class="bg" src="assets/slides/s21.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:6.867%;top:33.754%;font-size:2.0202cqw"><span class="fr">THE FIRST CONNECTION</span></div><div class="t" style="left:6.867%;top:45.422%;font-size:2.0202cqw"><span class="fr">Laya instinctively releases a larva</span></div><div class="t" style="left:6.867%;top:49.909%;font-size:2.0202cqw"><span class="fr">that invades the mind of the worker who rescued her.</span></div><div class="t" style="left:6.867%;top:57.089%;font-size:2.0202cqw"><span class="fr">Still unconscious, her mind is flooded with memories</span></div><div class="t" style="left:6.867%;top:61.577%;font-size:2.0202cqw"><span class="fr">of a world she has never known,</span></div><div class="t" style="left:6.867%;top:66.064%;font-size:2.0202cqw"><span class="fr">breaking centuries of silence.</span></div></div>
+</section><section class="slide" id="s22" data-n="22">
+ <div class="stage"><img class="bg" src="assets/slides/s22.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:72.338%;transform:translateX(-50%);top:42.929%;font-size:2.0202cqw"><span class="fr">A FACE FROM THE PAST</span></div><div class="t" style="left:72.338%;transform:translateX(-50%);top:54.596%;font-size:2.0202cqw"><span class="fr">Through the worker’s memories,</span></div><div class="t" style="left:72.338%;transform:translateX(-50%);top:59.084%;font-size:2.0202cqw"><span class="fr">Laya discovers a modern world</span></div><div class="t" style="left:72.338%;transform:translateX(-50%);top:63.571%;font-size:2.0202cqw"><span class="fr">filled with strange customs and unfamiliar faces.</span></div><div class="t" style="left:72.338%;transform:translateX(-50%);top:70.751%;font-size:2.0202cqw"><span class="fr">Among them, a man identical to Alok appears.</span></div><div class="t" style="left:72.338%;transform:translateX(-50%);top:77.931%;font-size:2.0202cqw"><span class="fr">The vision awakens in her</span></div><div class="t" style="left:72.338%;transform:translateX(-50%);top:82.419%;font-size:2.0202cqw"><span class="fr">an inexplicable sense of loss</span></div><div class="t" style="left:72.339%;transform:translateX(-50%);top:86.906%;font-size:2.0202cqw"><span class="fr">and an obsessive desire to find him.</span></div></div>
+</section><section class="slide" id="s23" data-n="23">
+ <div class="stage"><img class="bg" src="assets/slides/s23.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="right:7.610%;top:19.006%;font-size:2.0202cqw"><span class="fr">THE RISE OF A NEW LAYA</span></div><div class="t" style="right:7.610%;top:33.367%;font-size:2.0202cqw"><span class="fr">Rehydrated, Laya suddenly opens her eyes, leaving</span></div><div class="t" style="right:7.610%;top:37.854%;font-size:2.0202cqw"><span class="fr">the medical team stunned.</span></div><div class="t" style="right:7.610%;top:45.034%;font-size:2.0202cqw"><span class="fr">Driven by an obsession she cannot explain,</span></div><div class="t" style="right:7.609%;top:49.522%;font-size:2.0202cqw"><span class="fr">she begins absorbing the memories and experiences</span></div><div class="t" style="right:7.610%;top:54.009%;font-size:2.0202cqw"><span class="fr">of those around her,</span></div><div class="t" style="right:7.609%;top:58.497%;font-size:2.0202cqw"><span class="fr">searching for clues about the mysterious man.</span></div><div class="t" style="right:7.610%;top:65.677%;font-size:2.0202cqw"><span class="fr">With each new mind she enters,</span></div><div class="t" style="right:7.611%;top:70.164%;font-size:2.0202cqw"><span class="fr">Laya gains knowledge, influence,</span></div><div class="t" style="right:7.611%;top:74.652%;font-size:2.0202cqw"><span class="fr">access to privileged information, and wealth.</span></div><div class="t" style="right:7.611%;top:81.832%;font-size:2.0202cqw"><span class="fr">A new Laya is emerging.</span></div></div>
+</section><section class="slide" id="s24" data-n="24">
+ <div class="stage"><img class="bg" src="assets/slides/s24.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:47.737%;transform:translateX(-50%);top:26.178%;font-size:2.0202cqw"><span class="fr">LOVE NEVER</span></div><div class="t" style="left:47.738%;transform:translateX(-50%);top:30.665%;font-size:2.0202cqw"><span class="fr">FORGETS</span></div><div class="t" style="left:47.738%;transform:translateX(-50%);top:45.025%;font-size:2.0202cqw"><span class="fr">A man with Alok’s face</span></div><div class="t" style="left:47.738%;transform:translateX(-50%);top:49.513%;font-size:2.0202cqw"><span class="fr">is an artificial intelligence engineer</span></div><div class="t" style="left:47.738%;transform:translateX(-50%);top:54.000%;font-size:2.0202cqw"><span class="fr">living in California.</span></div><div class="t" style="left:47.738%;transform:translateX(-50%);top:61.180%;font-size:2.0202cqw"><span class="fr">A new destiny for Laya.</span></div></div>
+</section><section class="slide" id="s25" data-n="25">
+ <div class="stage"><img class="bg" src="assets/slides/s25.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:49.999%;transform:translateX(-50%);top:18.880%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0097em">Dracula embodied some of the fears of its time:</span></div><div class="t" style="left:50.018%;transform:translateX(-50%);top:22.919%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0101em">fear of the foreigner, of contagion, and of forbidden desire.</span></div><div class="t" style="left:49.995%;transform:translateX(-50%);top:30.996%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0097em">Decades earlier, Frankenstein had already given voice to the fear that science</span></div><div class="t" style="left:50.006%;transform:translateX(-50%);top:35.035%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0100em">could desecrate the dead and assume the role of God.</span></div><div class="t" style="left:50.006%;transform:translateX(-50%);top:43.113%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0098em">In Strange Case of Dr Jekyll and Mr Hyde,</span></div><div class="t" style="left:50.002%;transform:translateX(-50%);top:47.151%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0098em">the unease came from the violent impulses</span></div><div class="t" style="left:50.004%;transform:translateX(-50%);top:51.190%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0099em">a man of impeccable reputation could secretly nurture.</span></div><div class="t" style="left:50.003%;transform:translateX(-50%);top:59.268%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0099em">Our fascination with artificial intelligence carries with it the fear</span></div><div class="t" style="left:50.005%;transform:translateX(-50%);top:63.306%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0100em">of losing our memory, our autonomy, and our ability to think critically.</span></div><div class="t" style="left:50.004%;transform:translateX(-50%);top:67.345%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0099em">We fear giving in to our own compulsions, having our privacy invaded,</span></div><div class="t" style="left:50.006%;transform:translateX(-50%);top:71.384%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0099em">and no longer knowing what is real.</span></div><div class="t" style="left:50.011%;transform:translateX(-50%);top:79.462%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0100em">Laya gives form to some of the deepest fears of our time,</span></div><div class="t" style="left:50.004%;transform:translateX(-50%);top:83.500%;font-size:1.7551cqw"><span class="fi" style="letter-spacing:0.0101em">including those that arise from the very things we find most alluring.</span></div><div class="t" style="left:11.196%;transform:translateX(-50%);top:6.552%;font-size:1.5152cqw"><span class="fr" style="color:#968e82">WHY NOW?</span></div><div class="t" style="left:11.196%;transform:translateX(-50%);top:10.524%;font-size:1.5152cqw"><span class="fr" style="color:#968e82">(or what are we afraid of?)</span></div></div>
+</section><section class="slide" id="s26" data-n="26">
+ <div class="stage"><img class="bg" src="assets/slides/s26.webp" alt="Comparables — Dracula (Bram Stoker): Monstrous Transformation, Insatiable Thirst. The Invisible Life of Addie LaRue (V. E. Schwab): Supernatural Bargains, Fragile Memories. Mexican Gothic (Silvia Moreno-Garcia): Invasive Organisms, Bodily Horror. Rebecca (Daphne du Maurier): Buried Secrets, Haunting Absence. Strange Case of Dr Jekyll and Mr Hyde (Robert Louis Stevenson): Divided Identity, The Pleasure of Power." width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:5.150%;top:6.856%;font-size:1.5152cqw"><span class="fr" style="color:#968e82">COMPARABLES</span></div></div>
+</section><section class="slide" id="s27" data-n="27">
+ <div class="stage"><img class="bg" src="assets/slides/s27.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:4.645%;top:6.856%;font-size:1.5152cqw"><span class="fr" style="letter-spacing:-0.0103em;color:#968e82">AUTHOR</span></div><div class="t" style="left:45.581%;top:12.120%;font-size:2.0202cqw"><span class="fr" style="color:#968e82">JULIO CAMACHO, Writer</span></div><div class="t" style="left:45.581%;top:25.118%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">A psychoanalyst and playwright,</span></div><div class="t" style="left:45.581%;top:28.933%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">Julio Camacho has spent more than three decades</span></div><div class="t" style="left:45.581%;top:32.747%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">writing drama and studying human behavior.</span></div><div class="t" style="left:45.581%;top:40.376%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">In his Gothic novel, he explores private fears</span></div><div class="t" style="left:45.581%;top:44.190%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">and the shared anxieties of our time</span></div><div class="t" style="left:45.581%;top:48.005%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">through a love story</span></div><div class="t" style="left:45.581%;top:51.819%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">that gradually takes on the character of classic horror.</span></div><div class="t" style="left:45.581%;top:59.448%;font-size:1.6288cqw"><span class="fr" style="word-spacing:0.0984em;color:#968e82">He is the founder of Metron Showrunners and the creator of </span><span class="fi" style="color:#968e82">Hybris</span><span class="fr" style="color:#968e82">,</span></div><div class="t" style="left:45.581%;top:63.262%;font-size:1.6288cqw"><span class="fr" style="word-spacing:0.1262em;color:#968e82">an epic drama inspired by Greek mythology and conceived for both</span></div><div class="t" style="left:45.581%;top:67.077%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">literature and television.</span></div><div class="t" style="left:45.581%;top:74.706%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">His portfolio of intellectual property includes</span></div><div class="t" style="left:45.581%;top:78.520%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">the limited series </span><span class="fi" style="color:#968e82">Inter/Sessions</span><span class="fr" style="color:#968e82">, the anthology series </span><span class="fi" style="color:#968e82">Immune</span><span class="fr" style="color:#968e82">,</span></div><div class="t" style="left:45.581%;top:82.334%;font-size:1.6288cqw"><span class="fr" style="color:#968e82">and the feature comedy </span><span class="fi" style="color:#968e82">Adorable Mrs. Steele</span><span class="fr" style="color:#968e82">.</span></div></div>
+</section><section class="slide" id="s28" data-n="28">
+ <div class="stage"><img class="bg" src="assets/slides/s28.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><div class="t" style="left:49.521%;transform:translateX(-50%);top:5.542%;font-size:1.1111cqw"><span class="ac" style="letter-spacing:0.0280em;word-spacing:-0.0330em;color:#d5d5d5">An Original Intellectual Property of Metron Showrunners</span></div><div class="t" style="left:49.520%;transform:translateX(-50%);top:55.122%;font-size:1.8813cqw"><span class="fi" style="color:#968e82">For love, she embraced eternity but relinquished her humanity.</span></div><div class="t" style="left:38.638%;transform:translateX(-50%);top:92.577%;font-size:1.2626cqw"><span class="av" style="letter-spacing:-0.0210em;color:#f1eeef">metronshowrunners@gmail.com</span></div><div class="t" style="left:56.864%;transform:translateX(-50%);top:93.000%;font-size:1.2626cqw"><span class="av" style="letter-spacing:-0.0540em;word-spacing:0.0650em;color:#f1eeef">+1 (754) 217-9726</span></div><a class="hit" href="mailto:metronshowrunners@gmail.com" style="left:29.6%;top:91.6%;width:18.1%;height:5.2%" aria-label="Email Metron Showrunners"></a><a class="hit" href="https://wa.me/17542179726" target="_blank" rel="noopener" style="left:51.4%;top:91.6%;width:15.2%;height:5.6%" aria-label="WhatsApp +1 (754) 217-9726"></a></div>
+</section>
+</main>
+<script>(() => {
+  const slides = [...document.querySelectorAll('.slide')];
+  const stageOf = n => document.querySelector(`#s${n} .stage`);
+
+  /* ---------- discreet index + keyboard ---------- */
+  const links = [...document.querySelectorAll('.rail a')];
+  let cur = -1;
+  const rail = () => {
+    const h = innerHeight; let c = 0;
+    slides.forEach((s, i) => { if (s.getBoundingClientRect().top < h * .5) c = i; });
+    if (c === cur) return; cur = c;
+    links.forEach((a, i) => { const d = Math.abs(i - c);
+      a.style.setProperty('--len', Math.max(5, 24 - d * 5) + 'px');
+      a.style.setProperty('--op', Math.max(.22, .95 - d * .17).toFixed(2)); });
+  };
+  addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const d = ['ArrowDown', 'PageDown', 'ArrowRight', ' '].includes(e.key) ? 1 : ['ArrowUp', 'PageUp', 'ArrowLeft'].includes(e.key) ? -1 : 0;
+    if (!d) return; e.preventDefault();
+    const h = innerHeight; let c = 0;
+    slides.forEach((s, i) => { if (s.getBoundingClientRect().top < h * .4) c = i; });
+    const t = slides[Math.max(0, Math.min(slides.length - 1, c + d))];
+    scrollTo({ top: t.offsetTop, behavior: 'auto' });
+  });
+
+  /* ---------- two small larvae ----------
+     A: appears on Laya's fingers (12), crawls down and slips into the man's ear (13)
+     B: the larva on the worker's shoulder (21) creeps slowly forward            */
+  const W = [
+    { tex: 'assets/slides/worm-a.png', size: 101.2 / 2400, amp: .03, shadow: .32, meander: .12, keyFrom: 5, shade: true,
+      path: [[11, [[60.67, 38.31], [64.41, 33.61], [66.3, 32.5], [68.2, 33.8], [69.4, 37.6], [70.1, 45], [71, 58], [72, 72], [73, 86], [73.5, 99]]],
+             [12, [[72.5, 2.5], [66, 6.5], [57, 12], [51.5, 20], [50.2, 30], [50.6, 41], [52, 54], [55, 67], [60, 80], [67.5, 89], [77, 95.5], [84, 99.2]]],
+             [13, [[85.7, 2.4], [86.9, 8.6], [87.5, 14.6], [87.6, 19.6], [87.1, 23.6], [86.1, 26.4], [85.3, 27.5], [84.9, 27.7]]]],
+      enter: true },
+    { tex: 'assets/slides/worm-b.png', size: 223 / 2400, amp: .045, meander: .16, rest: 0, flex: .1, shadow: .38, sx: -.06, sy: .36, filter: 'brightness(.8) contrast(.78) saturate(.8)',
+      path: [[21, [[69.17, 50.37], [70.83, 49.48], [72.5, 48.59], [74.17, 47.7], [75.83, 46.81], [77.5, 45.85], [79.17, 44.96], [80.83, 44.07], [82.5, 43.19], [84.17, 42.3], [85.83, 41.48], [87.5, 40.67], [89.17, 39.85], [91.67, 38.7]]]],
+      prog() { const y = scrollY + innerHeight / 2; return (y - slideY(21, .1)) / (slideY(21, .95) - slideY(21, .1)); },
+      seen() { return 1; }, head0: 223 / 2400 + .0005, advance: .07 },
+    { tex: 'assets/slides/worm-c.png', size: 68 / 2400, amp: .03, meander: .08, rest: 0, shadow: .2, pass: true, alpha: .9,
+      filter: 'contrast(.9) saturate(.75)', veil: { n: 23, path: 'M430.32 70.00 L698.59 70.00 C716.17 70.00 726.72 70.00 733.75 72.94 C743.88 76.63 751.87 84.61 755.56 94.75 C758.49 101.78 758.49 112.33 758.49 129.90 L758.49 339.11 C758.49 356.69 758.49 367.23 755.56 374.26 C751.87 384.40 743.88 392.38 733.75 396.07 C726.72 399.01 716.17 399.01 698.59 399.01 L430.32 399.01 C412.74 399.01 402.20 399.01 395.17 396.07 C385.03 392.38 377.05 384.40 373.36 374.26 C370.42 367.23 370.42 356.69 370.42 339.11 L370.42 129.90 C370.42 112.33 370.42 101.78 373.36 94.75 C377.05 84.61 385.03 76.63 395.17 72.94 C402.20 70.00 412.74 70.00 430.32 70.00 Z', op: 0.3965 }, shade0: .55,
+      path: [[23, [[45.63, 85.19], [46.67, 87.78], [47.92, 90.74], [49.58, 93.7], [51.67, 96.3], [53.75, 98.15], [55.42, 99.11]]]],
+      prog() { const y = scrollY + innerHeight / 2; return (y - slideY(23, .58)) / (slideY(23, 1.2) - slideY(23, .58)); } },
+  ];
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const slideY = (n, f) => { const st = stageOf(n), r = st.getBoundingClientRect(); return r.top + scrollY + f * r.height; };
+  let unit = innerWidth, dpr = 1;
+  W.forEach(w => {
+    w.img = new Image(); w.img.src = w.tex; w.img.onload = () => { w.ready = true; kick(); };
+    w.cv = document.createElement('canvas'); w.cv.className = 'worm'; w.cv.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(w.cv); w.ctx = w.cv.getContext('2d'); w.L = null; w.phase = 0;
+  });
+  const layout = () => {
+    dpr = Math.min(2, devicePixelRatio || 1);
+    W.forEach(w => {
+      const raw = [];
+      w.path.forEach(([n, list]) => { const r = stageOf(n).getBoundingClientRect(), top = r.top + scrollY, left = r.left + scrollX;
+        unit = r.width; list.forEach(([x, y]) => raw.push([left + x / 100 * r.width, top + y / 100 * r.height])); });
+      const pts = [];
+      for (let i = 0; i < raw.length - 1; i++) {
+        const p0 = raw[Math.max(0, i - 1)], p1 = raw[i], p2 = raw[i + 1], p3 = raw[Math.min(raw.length - 1, i + 2)];
+        const n = Math.max(3, Math.ceil(Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) / 1.5));
+        for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t;
+          pts.push([0, 1].map(c => .5 * (2 * p1[c] + (-p0[c] + p2[c]) * t + (2 * p0[c] - 5 * p1[c] + 4 * p2[c] - p3[c]) * t2 + (-p0[c] + 3 * p1[c] - 3 * p2[c] + p3[c]) * t3))); }
+      }
+      pts.push(raw[raw.length - 1]);
+      w.len = Math.max(8, unit * w.size);
+      w.rest = w.rest === 0 ? 0 : Math.hypot(raw[1][0] - raw[0][0], raw[1][1] - raw[0][1]);
+      if (w.meander) {   // a crawling larva never moves in a straight line
+        let c0 = 0; const out = pts.map((p, i) => {
+          if (i) c0 += Math.hypot(p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]);
+          const a = pts[Math.max(0, i - 2)], b = pts[Math.min(pts.length - 1, i + 2)], tl = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+          const ramp = clamp((c0 - w.rest) / (w.len * 2), 0, 1);   // the resting pose stays exactly as photographed
+          const nx = -(b[1] - a[1]) / tl, ny = (b[0] - a[0]) / tl, o = ramp * w.len * w.meander * Math.sin((c0 - w.rest) / (w.len * 1.7) * 6.283);
+          return [p[0] + nx * o, p[1] + ny * o]; });
+        pts.splice(0, pts.length, ...out);
+      }
+      const cum = [0]; for (let i = 1; i < pts.length; i++) cum[i] = cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+      w.pts = pts; w.cum = cum; w.total = cum[cum.length - 1];
+      // key points: arc length of the path point closest to each raw waypoint
+      w.keys = raw.map(r => { let bi = 0, bd = 1e18; pts.forEach((p, i) => { const d = (p[0] - r[0]) ** 2 + (p[1] - r[1]) ** 2; if (d < bd) { bd = d; bi = i; } }); return [cum[bi], r[1]]; });
+    });
+  };
+  const at = (w, L) => {
+    L = clamp(L, 0, w.total); const c = w.cum; let lo = 0, hi = c.length - 1;
+    while (hi - lo > 1) { const m = (lo + hi) >> 1; if (c[m] < L) lo = m; else hi = m; }
+    const k = (L - c[lo]) / Math.max(1e-6, c[hi] - c[lo]), a = w.pts[lo], b = w.pts[hi];
+    return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+  };
+  const targetOf = w => {
+    if (w.enter) {   // the reader's eye (upper third of the screen) pulls the larva along its path
+      const y = scrollY + innerHeight * .3, h11 = stageOf(11).getBoundingClientRect().height;
+      const k = [[w.keys[1][0], w.keys[1][1] + h11 * .16], ...w.keys.slice(w.keyFrom)];
+      if (y <= k[0][1]) return k[0][0];
+      for (let i = 0; i < k.length - 1; i++) if (y <= k[i + 1][1]) return k[i][0] + (k[i + 1][0] - k[i][0]) * (y - k[i][1]) / (k[i + 1][1] - k[i][1]);
+      const lastK = k[k.length - 1], h13 = stageOf(13).getBoundingClientRect().height;
+      return lastK[0] + clamp((y - lastK[1]) / (h13 * .12), 0, 1) * (w.len + 2);   // slips into the ear
+    }
+    const p = clamp(w.prog(), 0, 1);
+    if (w.pass) return p * (w.total + w.len + 2);                       // emerges, crawls, disappears under the cuff
+    return w.head0 * unit + p * w.advance * unit;
+  };
+  let last = performance.now(), sleeping = true;
+  const frame = now => {
+    const dt = Math.min(64, now - last) / 1000; last = now; let busy = false;
+    W.forEach(w => {
+      if (!w.ready || !w.pts) return;
+      const tL = targetOf(w);
+      if (w.L === null) w.L = tL;
+      const dL = (tL - w.L) * Math.min(1, dt * (w.enter ? 2.2 : 1.4));
+      w.L += dL; if (Math.abs(tL - w.L) > .05) busy = true;
+      const r = stageOf(w.path[0][0]).getBoundingClientRect(), r2 = stageOf(w.path[w.path.length - 1][0]).getBoundingClientRect();
+      const vis = r2.bottom > -50 && r.top < innerHeight + 50;
+      const alpha = w.seen ? w.seen() : 1;
+      if (!vis || alpha <= 0.001 || ((w.enter || w.pass) && w.L - w.len >= w.total - .3) || (w.pass && w.L <= .5)) { w.cv.style.display = 'none'; return; }
+      busy = true;  // breathing while on screen
+      w.phase += Math.abs(dL) / w.len * 5 + dt * .9; w.mphase = (w.mphase || 0) + dL / w.len * 4;
+      draw(w, alpha);
+    });
+    if (busy) requestAnimationFrame(frame); else sleeping = true;
+  };
+  const draw = (w, alpha) => {
+    const img = w.img, tw = img.naturalWidth, th = img.naturalHeight, len = w.len, thick = len * th / tw * (w.plump || 1);
+    const STEP = Math.max(1, Math.round(tw / Math.max(24, len * 1.6)));
+    const strips = [];
+    let s = w.L;
+    for (let c = 0; c < tw; c += STEP) {
+      const f = 1 + w.amp * Math.sin(w.phase - c / tw * 12.6);
+      const ds = STEP / tw * len * f;
+      if (s <= w.total + .01 && s >= 0) {
+        let p = at(w, s); const q = at(w, s + 1), ang = Math.atan2(q[1] - p[1], q[0] - p[0]);
+        if (w.flex) { const u = c / tw, o = w.flex * len * Math.sin(w.mphase - u * 3.6) * Math.sin(Math.PI * u);
+          p = [p[0] - Math.sin(ang) * o, p[1] + Math.cos(ang) * o]; }
+        strips.push([c, p, ang, ds, 1 - .5 * (f - 1)]);
+      }
+      s -= ds;
+    }
+    if (!strips.length) { w.cv.style.display = 'none'; return; }
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    strips.forEach(([, p]) => { x0 = Math.min(x0, p[0]); y0 = Math.min(y0, p[1]); x1 = Math.max(x1, p[0]); y1 = Math.max(y1, p[1]); });
+    const pad = thick * 1.2 + 4; x0 -= pad; y0 -= pad; x1 += pad; y1 += pad;
+    const cw = Math.ceil(x1 - x0), ch = Math.ceil(y1 - y0);
+    const cv = w.cv, ctx = w.ctx;
+    if (cv.width !== Math.ceil(cw * dpr) || cv.height !== Math.ceil(ch * dpr)) { cv.width = Math.ceil(cw * dpr); cv.height = Math.ceil(ch * dpr); cv.style.width = cw + 'px'; cv.style.height = ch + 'px'; }
+    cv.style.display = 'block'; cv.style.left = x0 + 'px'; cv.style.top = y0 + 'px'; cv.style.opacity = (alpha * (w.alpha || 1)).toFixed(3); if (w.filter) cv.style.filter = w.filter;
+    if (w.shade) { const hy = strips[0][1][1], t12 = slideY(12, 0), t13 = slideY(13, 0), h = stageOf(12).getBoundingClientRect().height;
+      const k1 = clamp((hy - t12 + h * .1) / (h * .2), 0, 1), k2 = clamp((hy - t13 + h * .1) / (h * .2), 0, 1);
+      cv.style.filter = `brightness(${(1 + .04 * k1).toFixed(3)}) saturate(${(.9 - .25 * k1 - .1 * k2).toFixed(3)}) contrast(.92)`; }
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+    // faint contact shadow
+    ctx.setTransform(dpr, 0, 0, dpr, -x0 * dpr, -y0 * dpr);
+    ctx.save(); ctx.globalAlpha = w.shadow || .22; ctx.strokeStyle = '#000'; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.lineWidth = thick * .55; ctx.filter = `blur(${Math.max(1, thick * .25).toFixed(1)}px)`;
+    ctx.beginPath(); strips.forEach(([, p], i) => { const x = p[0] + thick * (w.sx || .04), y = p[1] + thick * (w.sy || .22); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); ctx.restore();
+    for (let i = strips.length - 1; i >= 0; i--) {
+      const [c, p, ang, ds, wf] = strips[i];
+      ctx.setTransform(dpr, 0, 0, dpr, -x0 * dpr, -y0 * dpr);
+      ctx.translate(p[0], p[1]); ctx.rotate(ang + Math.PI);
+      ctx.drawImage(img, c, 0, Math.min(STEP, tw - c), th, -ds * .1, -thick * wf / 2, ds * 1.25, thick * wf);
+    }
+    if (w.shade0) {   // still half in the shadow it crawled out of
+      const p0 = at(w, 0); ctx.setTransform(dpr, 0, 0, dpr, -x0 * dpr, -y0 * dpr); ctx.globalCompositeOperation = 'source-atop';
+      const g = ctx.createRadialGradient(p0[0], p0[1], 0, p0[0], p0[1], len * .9);
+      g.addColorStop(0, `rgba(10,8,7,${w.shade0})`); g.addColorStop(1, 'rgba(10,8,7,0)');
+      ctx.fillStyle = g; ctx.fillRect(x0, y0, cw, ch); ctx.globalCompositeOperation = 'source-over';
+    }
+    if (w.veil) {     // seen through the slide's own translucent panel, like the photo beneath it
+      const r = stageOf(w.veil.n).getBoundingClientRect(), k = r.width / 792;
+      w.veilPath = w.veilPath || new Path2D(w.veil.path);
+      ctx.setTransform(dpr * k, 0, 0, dpr * k, (r.left + scrollX - x0) * dpr, (r.top + scrollY - y0) * dpr);
+      ctx.globalCompositeOperation = 'source-atop'; ctx.fillStyle = `rgba(0,0,0,${w.veil.op})`; ctx.fill(w.veilPath);
+      ctx.globalCompositeOperation = 'source-over';
+    }
+  };
+  const kick = () => { rail(); if (sleeping) { sleeping = false; last = performance.now(); requestAnimationFrame(frame); } };
+  const relayout = () => { layout(); W.forEach(w => w.L = null); kick(); };
+  addEventListener('scroll', kick, { passive: true });
+  addEventListener('resize', relayout);
+  addEventListener('load', relayout);
+  document.fonts && document.fonts.ready.then(relayout);
+  relayout();
+})();
+</script>
+</body>
+</html>

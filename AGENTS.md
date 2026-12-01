@@ -56,8 +56,10 @@ public/                  The site. Copied as-is to dist/.
   assets/                Local fonts (woff2), glightbox, OFL license.
   images/                Key art (landscape + -portrait) and books/ covers.
   hybris/                Standalone Hybris page + series-bible.html.
+  laya-synopsis/         Standalone Laya visual synopsis.
   hotsite.zip            Download packages of the pages above.
   hybris.zip
+  laya-visual-synopsis.zip
   _redirects             Cloudflare rules (/hotsite/* → /). Not served.
 scripts/build.mjs        public/ → dist/.
 scripts/preview.mjs      Local server that mimics Cloudflare Pages
