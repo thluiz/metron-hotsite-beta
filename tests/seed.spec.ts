@@ -5,7 +5,7 @@ import { expect, test, type Page } from '@playwright/test';
 
    The home is public/index.html: a 7-slide key-art carousel (Laya,
    Inter/Sessions, Hybris, Mrs. Steele, Not Even Death, Cell Phone, Immune)
-   that STARTS ON SLIDE 2 (Inter/Sessions, `let cur = 1` in the script),
+   that STARTS ON SLIDE 1 (Laya, `let cur = 0` in the script),
    with one call-to-action (.cta) whose label and link change per slide, a
    numbered pager, the Metron Publishing shelf and a footer. */
 
@@ -38,10 +38,19 @@ test('the home loads every asset, with no 404 and no broken image', async ({ pag
   expect(failed).toEqual([]);
 });
 
-test('it opens on Inter/Sessions, with a disabled Coming Soon', async ({ page }) => {
+test('it opens on Laya, with View Project', async ({ page }) => {
   await page.goto('/');
+  await expect(page.locator('.slide.is-active')).toHaveAttribute('data-title', 'Laya');
+  await expect(page.locator('#now')).toHaveText('01');
+  await expect(cta(page)).toHaveText('View Project');
+  await expect(cta(page)).toHaveAttribute('href', 'https://files-laya.metronshowrunners.com/');
+  await expect(page.locator('.tick.is-active')).toHaveAttribute('data-dot', '0');
+});
+
+test('a slide without a link shows a disabled Coming Soon', async ({ page }) => {
+  await page.goto('/');
+  await goToSlide(page, 1);
   await expect(page.locator('.slide.is-active')).toHaveAttribute('data-title', 'Inter/Sessions');
-  await expect(page.locator('#now')).toHaveText('02');
   await expect(cta(page)).toHaveText('Coming Soon');
   await expect(cta(page)).not.toHaveAttribute('href', /./);
   await expect(cta(page)).toHaveAttribute('aria-disabled', 'true');
@@ -50,7 +59,6 @@ test('it opens on Inter/Sessions, with a disabled Coming Soon', async ({ page })
 for (const s of [
   { i: 2, title: 'Hybris', label: 'View Project', href: 'https://files.hybris.world/' },
   { i: 4, title: 'Not Even Death', label: 'View Script', href: 'https://files-ned.metronshowrunners.com/' },
-  { i: 0, title: 'Laya', label: 'View Project', href: 'https://files-laya.metronshowrunners.com/' },
 ]) {
   test(`the ${s.title} tick shows its slide and points the CTA to it`, async ({ page }) => {
     await page.goto('/');
@@ -73,7 +81,7 @@ test('the footer Laya Trailer link opens the teaser in the lightbox instead of n
 test('the arrows step through the slides and wrap around', async ({ page }) => {
   await page.goto('/');
   await page.locator('[data-nav="next"]').click();
-  await expect(page.locator('#now')).toHaveText('03');
+  await expect(page.locator('#now')).toHaveText('02');
   await goToSlide(page, 0);
   await page.locator('[data-nav="prev"]').click();
   await expect(page.locator('#now')).toHaveText('07');

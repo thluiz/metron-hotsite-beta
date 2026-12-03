@@ -70,7 +70,7 @@ tests/seed.spec.ts       Regression on iPhone SE/12/14 Pro Max.
 
 ## The home
 
-A 7-slide carousel that starts on slide 2 (Inter/Sessions). Each slide's
+A 7-slide carousel that starts on slide 1 (Laya). Each slide's
 `data-*` attributes drive the single call-to-action (`#cta`): label
 (`data-cta`), link (`data-href`, `data-aria`) and, with `data-lightbox`,
 opening the Laya teaser in the lightbox instead of navigating (no slide

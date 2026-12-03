@@ -10,6 +10,7 @@ left out rather than guessed at.
 ## 2026-12-03
 
 ### Changed
+- The home now opens on the Laya slide (slide 1) instead of Inter/Sessions.
 - Laya's slide CTA is now **View Project**, linking to
   `files-laya.metronshowrunners.com`, instead of opening the teaser. The
   teaser still opens in the lightbox from the footer's "Laya Trailer" link.
@@ -17,6 +18,8 @@ left out rather than guessed at.
 ### Tests
 - `seed.spec.ts`: the Laya CTA check now expects View Project, and the
   lightbox test opens the teaser from the footer link instead of the CTA.
+- `seed.spec.ts`: the opening test expects Laya with View Project; the
+  disabled Coming Soon is now checked on Inter/Sessions via its tick.
 
 ## 2026-12-01
 
