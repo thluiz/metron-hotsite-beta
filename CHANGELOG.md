@@ -7,6 +7,23 @@ The 2026-08-12 → 2026-09-20 entries were reconstructed from git history on
 grouped by commit date; anything not evident from the commits themselves was
 left out rather than guessed at.
 
+## 2026-12-03
+
+### Changed
+- Laya's slide CTA is now **View Project**, linking to
+  `files-laya.metronshowrunners.com`, instead of opening the teaser. The
+  teaser still opens in the lightbox from the footer's "Laya Trailer" link.
+
+### Tests
+- `seed.spec.ts`: the Laya CTA check now expects View Project, and the
+  lightbox test opens the teaser from the footer link instead of the CTA.
+
+## 2026-12-01
+
+### Added
+- Static Laya visual synopsis at `/laya-synopsis/` and the
+  `laya-visual-synopsis.zip` download package.
+
 ## 2026-11-26
 
 ### Changed
@@ -24,7 +41,8 @@ left out rather than guessed at.
   `dist/`; `npm run preview` is a small Node server mimicking Cloudflare
   Pages. The unused Cinzel `.otf` fonts went too.
 - Laya's **View Project** button and the "Laya Project" footer link (added
-  2026-11-09) are not in the new page.
+  2026-11-09) are not in the new page. (The button came back as the slide
+  CTA on 2026-12-03.)
 
 ### Tests
 - `seed.spec.ts` rewritten for the new home: assets and images, the

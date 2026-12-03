@@ -71,10 +71,12 @@ tests/seed.spec.ts       Regression on iPhone SE/12/14 Pro Max.
 ## The home
 
 A 7-slide carousel that starts on slide 2 (Inter/Sessions). Each slide's
-`data-*` attributes drive the single call-to-action (`#cta`): label, link,
-and whether it opens the teaser in the lightbox. Slides without
-`data-href` show a disabled "Coming Soon". To add or change a project, edit
-its `.slide` and the matching `.tick` in the pager.
+`data-*` attributes drive the single call-to-action (`#cta`): label
+(`data-cta`), link (`data-href`, `data-aria`) and, with `data-lightbox`,
+opening the Laya teaser in the lightbox instead of navigating (no slide
+uses it today; the teaser opens from the footer's "Laya Trailer" link).
+Slides without `data-href` show a disabled "Coming Soon". To add or change
+a project, edit its `.slide` and the matching `.tick` in the pager.
 
 The METRON signature (`.sig`) is positioned in units measured on the
 3840-wide artwork. **Changed a key art, check the signature still sits
