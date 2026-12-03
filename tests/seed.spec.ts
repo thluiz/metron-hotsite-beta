@@ -50,7 +50,7 @@ test('it opens on Inter/Sessions, with a disabled Coming Soon', async ({ page })
 for (const s of [
   { i: 2, title: 'Hybris', label: 'View Project', href: 'https://files.hybris.world/' },
   { i: 4, title: 'Not Even Death', label: 'View Script', href: 'https://files-ned.metronshowrunners.com/' },
-  { i: 0, title: 'Laya', label: 'Watch Teaser', href: 'https://youtu.be/bXL5xmmQPys' },
+  { i: 0, title: 'Laya', label: 'View Project', href: 'https://files-laya.metronshowrunners.com/' },
 ]) {
   test(`the ${s.title} tick shows its slide and points the CTA to it`, async ({ page }) => {
     await page.goto('/');
@@ -63,11 +63,9 @@ for (const s of [
   });
 }
 
-test('the Laya CTA opens the teaser in the lightbox instead of navigating', async ({ page }) => {
+test('the footer Laya Trailer link opens the teaser in the lightbox instead of navigating', async ({ page }) => {
   await page.goto('/');
-  await goToSlide(page, 0);
-  await expect(cta(page)).toHaveText('Watch Teaser');
-  await cta(page).click();
+  await page.locator('footer a', { hasText: 'Laya Trailer' }).click();
   await expect(page.locator('.glightbox-container')).toBeVisible();
   expect(new URL(page.url()).pathname).toBe('/');
 });
