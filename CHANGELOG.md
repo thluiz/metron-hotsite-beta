@@ -7,6 +7,14 @@ The 2026-08-12 → 2026-09-20 entries were reconstructed from git history on
 grouped by commit date; anything not evident from the commits themselves was
 left out rather than guessed at.
 
+## 2026-12-04
+
+### Changed
+- New Hybris series bible at `/hybris/series-bible` (74 pages, images in
+  `hybris/assets/pages/`, plus the Nunito Sans font). The assets used only
+  by the previous bible were removed, and `hybris.zip` was rebuilt with the
+  new version.
+
 ## 2026-12-03
 
 ### Changed
