@@ -7,6 +7,13 @@ The 2026-08-12 → 2026-09-20 entries were reconstructed from git history on
 grouped by commit date; anything not evident from the commits themselves was
 left out rather than guessed at.
 
+## 2026-12-29
+
+### Changed
+- Hybris Book 4 (Neville's Story) is out: the "Coming October 2026" tag
+  became "2026", and the cover and a **Buy on Amazon** link now point to its
+  Amazon page, like books 1–3.
+
 ## 2026-12-04
 
 ### Changed
